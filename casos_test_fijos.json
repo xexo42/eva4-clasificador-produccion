@@ -1,0 +1,242 @@
+[
+  {
+    "texto": "maravilla",
+    "clase": "bueno"
+  },
+  {
+    "texto": "El disco máquina",
+    "clase": "bueno"
+  },
+  {
+    "texto": "El celular buenísimo",
+    "clase": "bueno"
+  },
+  {
+    "texto": "El computador el disco ssd vuela",
+    "clase": "bueno"
+  },
+  {
+    "texto": "El pantalla me gustó caleta",
+    "clase": "bueno"
+  },
+  {
+    "texto": "La wea buena, cumplió con todo lo prometido.",
+    "clase": "bueno"
+  },
+  {
+    "texto": "Sinceramente el audífonos: buenísimo",
+    "clase": "bueno"
+  },
+  {
+    "texto": "Cachai que el zapatillas: rápido",
+    "clase": "bueno"
+  },
+  {
+    "texto": "excelente",
+    "clase": "bueno"
+  },
+  {
+    "texto": "cumplió al 100",
+    "clase": "bueno"
+  },
+  {
+    "texto": "El laptop bueno",
+    "clase": "bueno"
+  },
+  {
+    "texto": "me gustó caleta",
+    "clase": "bueno"
+  },
+  {
+    "texto": "El celular rápido",
+    "clase": "bueno"
+  },
+  {
+    "texto": "El computador quedé peinado para atrás",
+    "clase": "bueno"
+  },
+  {
+    "texto": "wena la wea",
+    "clase": "bueno"
+  },
+  {
+    "texto": "me gustó mucho",
+    "clase": "bueno"
+  },
+  {
+    "texto": "Cachai que el teclado: llegó al tiro",
+    "clase": "bueno"
+  },
+  {
+    "texto": "La verdad es que el computador: potente",
+    "clase": "bueno"
+  },
+  {
+    "texto": "me gustó mucho",
+    "clase": "bueno"
+  },
+  {
+    "texto": "la wea buena",
+    "clase": "bueno"
+  },
+  {
+    "texto": "En resumen el laptop: una porquería de producto, no me gustó para nada la compra.",
+    "clase": "malo"
+  },
+  {
+    "texto": "porquería",
+    "clase": "malo"
+  },
+  {
+    "texto": "El celular basura",
+    "clase": "malo"
+  },
+  {
+    "texto": "A mi parecer el monitor: lento",
+    "clase": "malo"
+  },
+  {
+    "texto": "El audífonos fome la wea, no funciona para nada y el plástico es delgado.",
+    "clase": "malo"
+  },
+  {
+    "texto": "falló",
+    "clase": "malo"
+  },
+  {
+    "texto": "El laptop pantallazo azul",
+    "clase": "malo"
+  },
+  {
+    "texto": "No me gustó el producto, muy mala calidad y llegó roto.",
+    "clase": "malo"
+  },
+  {
+    "texto": "El monitor inoperativo",
+    "clase": "malo"
+  },
+  {
+    "texto": "El celular basura",
+    "clase": "malo"
+  },
+  {
+    "texto": "dañado",
+    "clase": "malo"
+  },
+  {
+    "texto": "El zapatillas llegó con fallas",
+    "clase": "malo"
+  },
+  {
+    "texto": "defectuoso",
+    "clase": "malo"
+  },
+  {
+    "texto": "El pantalla no compren esto, perdí mi dinero y no me gustó la calidad.",
+    "clase": "malo"
+  },
+  {
+    "texto": "pésima atención",
+    "clase": "malo"
+  },
+  {
+    "texto": "A mi parecer el pantalla: la wea mala",
+    "clase": "malo"
+  },
+  {
+    "texto": "El monitor devolución solicitada",
+    "clase": "malo"
+  },
+  {
+    "texto": "porquería",
+    "clase": "malo"
+  },
+  {
+    "texto": "El smartwatch se pega",
+    "clase": "malo"
+  },
+  {
+    "texto": "maldito",
+    "clase": "malo"
+  },
+  {
+    "texto": "normal",
+    "clase": "neutro"
+  },
+  {
+    "texto": "Es aceptable por el precio, ni tan bueno ni tan malo.",
+    "clase": "neutro"
+  },
+  {
+    "texto": "La verdad es que el computador: ni fu ni fa",
+    "clase": "neutro"
+  },
+  {
+    "texto": "El pantalla uso simple",
+    "clase": "neutro"
+  },
+  {
+    "texto": "Está ahí no más la wea, ni fu ni fa.",
+    "clase": "neutro"
+  },
+  {
+    "texto": "ahí no mas",
+    "clase": "neutro"
+  },
+  {
+    "texto": "ahí no más",
+    "clase": "neutro"
+  },
+  {
+    "texto": "la wea cumple no más",
+    "clase": "neutro"
+  },
+  {
+    "texto": "El smartwatch cumple no más",
+    "clase": "neutro"
+  },
+  {
+    "texto": "Debo decir que el notebook: me gustó a medias, el producto cumple su función básica.",
+    "clase": "neutro"
+  },
+  {
+    "texto": "Ahí no más la calidad, pero por la plata está bien.",
+    "clase": "neutro"
+  },
+  {
+    "texto": "Debo decir que el audífonos: pasable",
+    "clase": "neutro"
+  },
+  {
+    "texto": "El monitor batería justa pero aceptable",
+    "clase": "neutro"
+  },
+  {
+    "texto": "El notebook velocidad estándar",
+    "clase": "neutro"
+  },
+  {
+    "texto": "cumple su función",
+    "clase": "neutro"
+  },
+  {
+    "texto": "El computador me gustó a medias, el producto cumple su función básica.",
+    "clase": "neutro"
+  },
+  {
+    "texto": "La wea cumple no más, ni muy buena ni muy mala.",
+    "clase": "neutro"
+  },
+  {
+    "texto": "El laptop el notebook es pasable",
+    "clase": "neutro"
+  },
+  {
+    "texto": "El smartwatch me gustó a medias, el producto cumple su función básica.",
+    "clase": "neutro"
+  },
+  {
+    "texto": "Debo decir que el celular: está normal la wea, ni muy bacán ni tan mala.",
+    "clase": "neutro"
+  }
+]
