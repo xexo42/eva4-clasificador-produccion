@@ -1,1 +1,21 @@
+name: CI del Clasificador en Producción
 
+on: [push, pull_request]
+
+jobs:
+  pruebas-calidad:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias ligeras de inferencia
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar suite de pruebas automáticas
+        run: pytest -v
